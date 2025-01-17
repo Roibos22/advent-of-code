@@ -1,0 +1,93 @@
+
+get_all_shortest_paths from (2, 3) to (1, 3)
+New shortest path found: ['<']
+Final path with A: ['<', 'A']
+
+get_all_shortest_paths from (2, 0) to (0, 1)
+New shortest path found: ['v', '<', '<']
+Additional path of same length: ['<', 'v', '<']
+Final path with A: ['v', '<', '<', 'A']
+Final path with A: ['<', 'v', '<', 'A']
+
+get_all_shortest_paths from (2, 0) to (1, 1)
+New shortest path found: ['v', '<']
+Additional path of same length: ['<', 'v']
+Final path with A: ['v', '<', 'A']
+Final path with A: ['<', 'v', 'A']
+
+get_all_shortest_paths from (1, 1) to (0, 1)
+New shortest path found: ['<']
+Final path with A: ['<', 'A']
+
+get_all_shortest_paths from (0, 1) to (0, 1)
+Already at target, returning ['A']
+RES ['v', '<', 'A', '<', 'A']
+
+get_all_shortest_paths from (2, 3) to (1, 2)
+New shortest path found: ['^', '<']
+Additional path of same length: ['<', '^']
+Final path with A: ['^', '<', 'A']
+Final path with A: ['<', '^', 'A']
+
+get_all_shortest_paths from (0, 1) to (1, 0)
+New shortest path found: ['>', '^']
+Final path with A: ['>', '^', 'A']
+
+get_all_shortest_paths from (1, 0) to (0, 1)
+New shortest path found: ['v', '<']
+Final path with A: ['v', '<', 'A']
+
+get_all_shortest_paths from (0, 1) to (0, 1)
+Already at target, returning ['A']
+
+get_all_shortest_paths from (0, 1) to (1, 0)
+New shortest path found: ['>', '^']
+Final path with A: ['>', '^', 'A']
+
+get_all_shortest_paths from (0, 1) to (2, 1)
+New shortest path found: ['>', '>']
+Final path with A: ['>', '>', 'A']
+
+get_all_shortest_paths from (2, 1) to (1, 0)
+New shortest path found: ['^', '<']
+Additional path of same length: ['<', '^']
+Final path with A: ['^', '<', 'A']
+Final path with A: ['<', '^', 'A']
+
+get_all_shortest_paths from (1, 0) to (1, 1)
+New shortest path found: ['v']
+Final path with A: ['v', 'A']
+
+get_all_shortest_paths from (1, 1) to (0, 1)
+New shortest path found: ['<']
+Final path with A: ['<', 'A']
+
+get_all_shortest_paths from (0, 1) to (2, 1)
+New shortest path found: ['>', '>']
+Final path with A: ['>', '>', 'A']
+
+get_all_shortest_paths from (2, 1) to (1, 0)
+New shortest path found: ['^', '<']
+Additional path of same length: ['<', '^']
+Final path with A: ['^', '<', 'A']
+Final path with A: ['<', '^', 'A']
+RES ['>', '>', 'A', '^', '<', 'A']
+
+get_all_shortest_paths from (2, 3) to (2, 0)
+New shortest path found: ['^', '^', '^']
+Final path with A: ['^', '^', '^', 'A']
+
+get_all_shortest_paths from (1, 0) to (1, 0)
+Already at target, returning ['A']
+
+get_all_shortest_paths from (1, 0) to (1, 0)
+Already at target, returning ['A']
+
+get_all_shortest_paths from (1, 0) to (1, 0)
+Already at target, returning ['A']
+RES ['^', '^', '^', 'A']
+
+get_all_shortest_paths from (2, 3) to (2, 3)
+Already at target, returning ['A']
+RES ['A']
+#1 ->  464

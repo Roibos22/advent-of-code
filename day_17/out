@@ -1,0 +1,89 @@
+A:  117440
+B:  0
+C:  0
+P:  [0, 3, 5, 4, 3, 0]
+-----
+code 0 operator 3 combo 3
+A:  14680
+B:  0
+C:  0
+Out: 
+-----
+code 5 operator 4 combo 14680
+A:  14680
+B:  0
+C:  0
+Out: 0
+-----
+code 3 operator 0 combo 0
+code 0 operator 3 combo 3
+A:  1835
+B:  0
+C:  0
+Out: 0
+-----
+code 5 operator 4 combo 1835
+A:  1835
+B:  0
+C:  0
+Out: 03
+-----
+code 3 operator 0 combo 0
+code 0 operator 3 combo 3
+A:  229
+B:  0
+C:  0
+Out: 03
+-----
+code 5 operator 4 combo 229
+A:  229
+B:  0
+C:  0
+Out: 035
+-----
+code 3 operator 0 combo 0
+code 0 operator 3 combo 3
+A:  28
+B:  0
+C:  0
+Out: 035
+-----
+code 5 operator 4 combo 28
+A:  28
+B:  0
+C:  0
+Out: 0354
+-----
+code 3 operator 0 combo 0
+code 0 operator 3 combo 3
+A:  3
+B:  0
+C:  0
+Out: 0354
+-----
+code 5 operator 4 combo 3
+A:  3
+B:  0
+C:  0
+Out: 03543
+-----
+code 3 operator 0 combo 0
+code 0 operator 3 combo 3
+A:  0
+B:  0
+C:  0
+Out: 03543
+-----
+code 5 operator 4 combo 0
+A:  0
+B:  0
+C:  0
+Out: 035430
+-----
+code 3 operator 0 combo 0
+A:  0
+B:  0
+C:  0
+Out: 035430
+-----
+#1 ->  0,3,5,4,3,0

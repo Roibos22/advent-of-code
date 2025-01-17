@@ -7,6 +7,8 @@ import (
 	"fmt"
 	"sort"
 	"os"
+	"reflect"
+	"testing"
 )
 
 func abs(x int) int {
@@ -89,4 +91,67 @@ func main() {
 	leftList, rightList := parse_file("input.txt")
 	fmt.Println("Part 1 -> ", part_one(leftList, rightList))
 	fmt.Println("Part 2 -> ", part_two(leftList, rightList))
+}
+
+// TESTS
+
+// TestAbs tests the abs function
+func TestAbs(t *testing.T) {
+	tests := []struct {
+		input    int
+		expected int
+	}{
+		{input: -5, expected: 5},
+		{input: 5, expected: 5},
+		{input: 0, expected: 0},
+	}
+
+	for _, test := range tests {
+		result := abs(test.input)
+		if result != test.expected {
+			t.Errorf("abs(%d) = %d; expected %d", test.input, result, test.expected)
+		}
+	}
+}
+
+// TestParseFile tests the parse_file function (mocking file operations is complex, so this is a placeholder)
+func TestParseFile(t *testing.T) {
+	// This is a placeholder. In practice, you would use a mock file or a temporary file.
+	// Example: Use os.WriteFile to create a temporary file for testing.
+}
+
+// TestPartOne tests the part_one function
+func TestPartOne(t *testing.T) {
+	leftList := []int{1, 2, 3}
+	rightList := []int{3, 2, 1}
+	expected := 4 // |1-3| + |2-2| + |3-1| = 2 + 0 + 2 = 4
+
+	result := part_one(leftList, rightList)
+	if result != expected {
+		t.Errorf("part_one(%v, %v) = %d; expected %d", leftList, rightList, result, expected)
+	}
+}
+
+// TestCount tests the count function
+func TestCount(t *testing.T) {
+	list := []int{1, 2, 2, 3, 3, 3}
+	target := 2
+	expected := 2
+
+	result := count(list, target)
+	if result != expected {
+		t.Errorf("count(%v, %d) = %d; expected %d", list, target, result, expected)
+	}
+}
+
+// TestPartTwo tests the part_two function
+func TestPartTwo(t *testing.T) {
+	leftList := []int{1, 2, 3}
+	rightList := []int{3, 2, 1}
+	expected := 10 // (1*1) + (1*2) + (1*3) = 1 + 2 + 3 = 6
+
+	result := part_two(leftList, rightList)
+	if result != expected {
+		t.Errorf("part_two(%v, %v) = %d; expected %d", leftList, rightList, result, expected)
+	}
 }
