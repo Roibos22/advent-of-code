@@ -1,1 +1,8 @@
 *.out
+
+# Puzzle inputs stay local: Advent of Code asks people not to publish them
+input*.txt
+example.txt
+
+.DS_Store
+__pycache__/
